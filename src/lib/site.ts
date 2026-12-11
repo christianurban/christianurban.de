@@ -13,13 +13,6 @@ export const SITE = {
 
 export const PROJECTS = [
   {
-    title: 'TC Drevenack',
-    kicker: 'Verein',
-    description: 'Die Webseite meines Tennisvereins – von mir gebaut und betreut.',
-    href: 'https://www.tc-drevenack.de/',
-    label: 'tc-drevenack.de',
-  },
-  {
     title: 'christianurban.de',
     kicker: 'Open Source',
     description: 'Diese Seite: Astro, Markdown und GitHub Actions, gehostet auf GitHub Pages.',
