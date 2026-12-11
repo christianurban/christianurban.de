@@ -1,6 +1,6 @@
 ---
 title: Passwörter im Team – wie wir Keeper eingeführt haben
-description: Zugangsdaten lagen bei uns im alten Passwort-Tool, in SharePoint, Confluence, Teams und E-Mails. Jetzt gibt es genau einen Ort dafür – Keeper. Was wir dabei an Regeln, Ordnerstruktur und Lizenzprozess festgelegt haben.
+description: Zugangsdaten lagen bei uns an verschiedenen Orten. Jetzt gibt es genau einen Ort dafür – Keeper. Was wir dabei an Regeln, Ordnerstruktur und Lizenzprozess festgelegt haben.
 date: 2026-12-11
 tags: [security, passwortmanager, keeper]
 ---
@@ -9,9 +9,9 @@ Heute habe ich bei uns die Einführung von **Keeper** als zentralem Passwortmana
 
 ## Ausgangslage: Zugangsdaten überall
 
-Zugangsdaten lagen bisher an vielen Orten: in einem älteren, selbst betriebenen Passwort-Tool, in SharePoint, Confluence, Teams, OneNote, Excel-Listen und E-Mails. Wer wann worauf Zugriff hatte und wann ein Passwort zuletzt geändert wurde, war oft kaum nachzuvollziehen.
+Zugangsdaten lagen bisher an verschiedenen Orten. Wer wann worauf Zugriff hatte und wann ein Passwort zuletzt geändert wurde, war oft kaum nachzuvollziehen.
 
-Das ist ab sofort nicht mehr zulässig. Das alte Tool ist abgekündigt, neue Einträge gibt es nur noch in Keeper, der Bestand wird nach Plan umgezogen.
+Damit ist jetzt Schluss: Neue Einträge gibt es nur noch in Keeper, der Bestand wird nach Plan umgezogen.
 
 ## Sechs Regeln für alle
 
@@ -19,7 +19,7 @@ Grundlage ist eine zentrale Passwortrichtlinie. Sie gilt intern und für alle Ku
 
 1. **Einzigartig** – ein eigenes, starkes Passwort oder eine Passphrase für jedes System.
 2. **Nur in Keeper** – gespeichert wird ausschließlich im freigegebenen Passwortmanager.
-3. **Alte Orte bereinigen** – SharePoint, Confluence, Teams, OneNote, Excel und E-Mail aufräumen.
+3. **Alte Orte bereinigen** – Zugangsdaten, die noch woanders liegen, umziehen und dort löschen.
 4. **Kein Klartext** – zu keinem Zeitpunkt, über keinen Kanal.
 5. **MFA aktivieren** – wo immer das System es anbietet.
 6. **Verdacht melden** – bei Verdacht auf Kompromittierung sofort melden und das Passwort ändern.
@@ -74,4 +74,4 @@ Das hat einen angenehmen Nebeneffekt: Genehmigung, Ablauf und Entzug der Zugriff
 
 ## Mein Fazit
 
-Das Werkzeug war der leichtere Teil. Die eigentliche Arbeit steckte in den Regeln: Wo liegt was, wer darf was, wie heißt ein Eintrag. Je weniger es da zu entscheiden gibt, desto eher wird Keeper auch wirklich genutzt – und desto schneller verschwinden die Passwörter aus Excel-Listen und Chatverläufen.
+Das Werkzeug war der leichtere Teil. Die eigentliche Arbeit steckte in den Regeln: Wo liegt was, wer darf was, wie heißt ein Eintrag. Je weniger es da zu entscheiden gibt, desto eher wird Keeper auch wirklich genutzt – und desto schneller verschwinden die Passwörter von den alten Ablageorten.
