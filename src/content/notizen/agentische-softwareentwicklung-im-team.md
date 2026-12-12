@@ -3,7 +3,6 @@ title: Agentische Softwareentwicklung im Team einführen
 description: "Wir arbeiten seit Monaten spec-getrieben mit KI-Agenten – aber der Prozess ist noch nicht stabil genug für das ganze Team. Drei Sitzungen mit einem Microsoft MVP haben gezeigt, wo die größten Hebel liegen: kleiner Kontext, unabhängige Reviews, Linter statt Stilprüfung per KI und ein neues Verständnis davon, was Menschen noch prüfen."
 date: 2026-12-12
 tags: [ki, claude-code, openspec]
-draft: true
 ---
 
 Seit einigen Monaten entwickeln wir [spec-getrieben mit OpenSpec](../spec-driven-development-openspec/) und KI-Agenten. Der Prozess funktioniert – aber noch nicht so stabil, dass wir ihn guten Gewissens dem ganzen Entwicklungsteam in die Hand geben. Deshalb haben wir uns Hilfe von außen geholt: einen Microsoft MVP aus der Business-Central-Community, der selbst seit über einem Jahr fast ausschließlich agentisch entwickelt.
