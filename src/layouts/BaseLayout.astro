@@ -36,6 +36,7 @@ const ogImage = await getImage({ src: portrait, width: 300, format: 'jpg' });
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
     <link rel="sitemap" href={url('/sitemap-index.xml')} />
+    <link rel="alternate" type="application/rss+xml" title={SITE.title} href={url('/feed.xml')} />
     <meta property="og:type" content={type} />
     <meta property="og:locale" content="de_DE" />
     <meta property="og:site_name" content={SITE.title} />

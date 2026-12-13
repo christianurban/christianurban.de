@@ -8,10 +8,10 @@ import { PROJECTS, SECTIONS, SECTION_KEYS, SITE, getAllPosts, url } from '../lib
 const latest = (await getAllPosts()).slice(0, 6);
 const personImage = await getImage({ src: portrait, width: 300, format: 'jpg' });
 
-// Strukturierte Daten für Suchmaschinen
+// Strukturierte Daten für Suchmaschinen: die Person und die Website
 const person = {
-  '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': new URL('#person', Astro.site).href,
   name: SITE.title,
   jobTitle: SITE.jobTitle,
   url: Astro.site?.href,
@@ -24,7 +24,17 @@ const person = {
     url: SITE.employer.url,
     address: { '@type': 'PostalAddress', addressLocality: SITE.employer.location },
   },
+  knowsAbout: ['KI-gestützte Softwareentwicklung', 'Claude Code', 'GitHub Copilot', 'GitHub', 'DevOps', 'Microsoft Dynamics 365 Business Central', 'Home Assistant'],
 };
+const website = {
+  '@type': 'WebSite',
+  name: SITE.title,
+  description: SITE.description,
+  url: Astro.site?.href,
+  inLanguage: 'de-DE',
+  author: { '@id': person['@id'] },
+};
+const structuredData = { '@context': 'https://schema.org', '@graph': [person, website] };
 
 const facts = [
   { label: 'Beruf', value: SITE.jobTitle },
@@ -37,7 +47,7 @@ const facts = [
 ---
 
 <BaseLayout>
-  <script type="application/ld+json" slot="head" set:html={JSON.stringify(person)} />
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(structuredData)} />
 
   <section class="hero">
     <Image
